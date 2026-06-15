@@ -2,9 +2,34 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.2.1] - Latest
+## [1.2.2] - Latest
 
 ### Added
+
+#### Golden Hands Trait
+- New **Golden Hands** trait: Parafolk who are gifted with their hands.
+- Items handled by **Golden Hands** Parafolk break far less often (≈ **−80% wear/breakage**).
+- **Golden Hands** Parafolk have an effective **+2 Repair skill level** — better, faster fixes.
+- **Golden Hands** Parafolk gain **+1 Inspired** while actively repairing something (pride in a job well mended).
+
+#### Viveur Trait
+- New **Viveur** trait: Parafolk who live for life's pleasures.
+- **25% of every paycheck** is spent on indulgences the moment it lands.
+- **Viveur** Parafolk gain **+3 Happy** during the post-payday glow (the joy of spending).
+
+### Changed
+
+#### Trait Descriptions Rework
+- Rewrote the descriptions of many traits across all **8 supported languages** with more evocative, gameplay-aligned flavor text.
+- Completed the **Italian** localization (translated remaining English placeholders; "Parafolk" → "Parapersone").
+
+#### Trait Icons
+- Refreshed many existing trait icons and added new ones (golden_hands, viveur, agitator, brawler, chic, cloudcuckoolander, drama-junkie, early-bird, enigmatic, escapist, festive, flirty, friendly).
+- Renamed `flirty_trait.png` → `flirty.png` and `friendly_trait.png` → `friendly.png`; removed the unused `brave_sims4.png`.
+
+---
+
+## [1.2.1]
 
 ### Performance
 - Trait checks are now instant regardless of how many traits a character has — no more scanning the full list on every frame for every emotion.
