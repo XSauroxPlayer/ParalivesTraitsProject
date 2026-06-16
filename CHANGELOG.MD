@@ -2,7 +2,45 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.2.2] - Latest
+## [1.2.3] - Latest - 2026-06-15
+
+### Added
+
+#### New Traits
+- **Computer Whiz** — picks up **Programming and Technology skills 25% faster**, and feels **Happy + Inspired** while using a computer.
+- **Materialistic** — every fresh purchase (catalog items, outfits, food and online orders) leaves them **glowing with Happiness** for a while.
+- **Virtuoso** — masters the Music skill faster (effective **+2 Music**) and feels **Inspired** while playing.
+- **Dance Machine** — effective **+2 Dancing** skill, and **Happy + Amused** while dancing.
+- **Gym Rat** — **+25% Exercising experience** and **Happy + Inspired** during any workout (push-ups, bench, yoga, treadmill, jogging…).
+- **Practice Makes Perfect** — learns **every skill 25% faster**.
+- **Witty** — naturally **Amused**, cracks more jokes, and brightens up Parafolk nearby.
+- **Excitable** — a baseline of **Happy + Amused**, and a **+25% job-performance** boost from all that energy.
+- **Vain** — turns **Flirty** at the mirror and shrugs off **Embarrassment**.
+- **Boring** — spreads **Boredom** to those around them and is rarely **Amused** themselves.
+- **Squeamish** — grows **Uncomfortable** near filthy objects.
+- **Snob** — utterly **Disgusted** when an unwashed (low-hygiene) Parafolk is nearby.
+- **Dislikes Children** — **Uncomfortable and Stressed** around babies, toddlers and children.
+- **Hates the Outdoors** — **Uncomfortable and Bored** whenever stuck outside.
+- **Steel Bladder** — the Bathroom need drains **~50% slower**.
+- **Hardly Hungry** — the Hunger need drains **~40% slower**.
+- **Lucky** — belongings break **~70% less often**, and fortune nudges **job performance** in their favor.
+- **Unlucky** — things break far more often in their hands, and work tends to go wrong.
+- **Frugal** — a nose for a bargain: **15% off every purchase** (catalog items, outfits, food and online orders).
+- **Flip Flopper** — their **other traits are re-rolled at random every day** when the daily story card arrives (the Flip Flopper trait itself always stays).
+
+### Changed
+
+#### Live Profile Updates
+- The profile's Traits section now updates **live** when a character's traits change behind the scenes (e.g. Flip Flopper's daily re-roll), instead of waiting for the profile to be reopened.
+
+### Fixed
+
+#### Dirty-Object Reactions
+- Traits that react to filth (**Neat**, **Squeamish**, **Slob**) now correctly detect dirty objects. They previously looked for an aura the game never publishes for dirty items; they now read the object's dirty **state** directly, so the reactions actually trigger.
+
+---
+
+## [1.2.2] - 2026-06-15
 
 ### Added
 
