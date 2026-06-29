@@ -2,7 +2,39 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.2.3] - Latest - 2026-06-15
+## [1.2.4] - Latest - 2026-06-16
+
+### Added
+
+#### New Traits
+- **Competitive** — a strong job performance fills them with **Inspiration** (and boosts performance further), falling behind makes them **Stressed**, and their drive grants **+20% Exercising experience**.
+- **Good Sense of Humor** — naturally **Amused** and very hard to **Bore**.
+- **No Sense of Humor** — humor is wasted on them: jokes leave them **less Amused** and **Bored** instead.
+- **Eccentric** — a gloriously unpredictable mood that drifts between feelings over time, plus **+20% Technology experience**.
+- **Family-Oriented** — overflowing with **Happiness** when a young child is nearby.
+- **High Metabolism** — the Hunger need drains much faster, but they gain **+25% Exercising experience**.
+- **Socially Awkward** — **Uncomfortable and Embarrassed** around people they aren't close to (a romantic partner puts them at ease).
+- **Morning Parafolk** — **Inspired and Happy** in the early hours and learn fastest before noon, but wind down and get **Bored** late at night.
+- **Party Animal** — **Happy and Inspired** the more people are gathered around them.
+- **Clingy** — **deeply Happy** with their partner close, but **Stressed** when apart from them.
+- **Dreamer** — a constant spark of **Inspiration**, though their wandering mind leaves them **Bored** at work.
+- **Rude** — **Amused** by their own sharp tongue, while everyone nearby feels **Uncomfortable**.
+- **Calm** — an unshakeable temperament that eases **Anger** and **Discomfort**.
+- **Disciplined** — self-control turns effort into **+25% job performance**, and a focused mind needs less entertainment (Fun drains slower).
+- **Quick Learner** — gains experience **20% faster on every skill**.
+- **Never Weary** — boundless stamina: the Energy need drains far more slowly.
+- **Loser** — struggles at work, growing **Sad** when falling behind, and even good days fall a little short.
+- **Generous** — **Happy** from the warmth of giving, lifting the spirits of everyone around them.
+- **Mean** — **Amused** by their own cruelty, draining the **Happiness** of those nearby.
+- **Intense** — lives at full volume: a constant edge of **Stress** but perpetual **Inspiration**.
+- **Inappropriate** — finds their own antics hilarious (**Amused**), leaving everyone nearby **Embarrassed**.
+
+### Fixed
+
+#### Opposite-Trait Cancellation
+- A character carrying two logically opposite traits (**Good Sense of Humor** + **No Sense of Humor**) no longer produces an incorrect leftover emotion. The two now cancel cleanly, leaving the underlying mood untouched regardless of internal evaluation order.
+
+## [1.2.3] - 2026-06-15
 
 ### Added
 
