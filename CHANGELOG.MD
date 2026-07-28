@@ -2,7 +2,23 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.2.4] - Latest - 2026-06-16
+## [1.2.5] - Latest - 2026-07-28
+
+### Added
+
+#### New Traits
+- **Great Hugger** — a hug from them leaves the other Parafolk **Happier and less Stressed** for the hour that follows, and their embraces almost never fall flat.
+- **Graceful** — **+15% job performance** and **+25% Dancing experience**, but a rare stumble leaves them **twice as Embarrassed**.
+
+### Changed
+
+#### Icons
+- Paralives-style artwork for 33 traits, replacing the previous icon set.
+
+#### UI
+- Resizable windows now draw a proper corner grip instead of a plain square.
+
+## [1.2.4] - 2026-06-16
 
 ### Added
 
