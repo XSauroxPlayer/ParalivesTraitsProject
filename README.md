@@ -1,5 +1,7 @@
 # Traits
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 A BepInEx mod for Paralives that adds a personality-traits system to the game.
 
 **Creator:** XSauroxPlayer
@@ -50,3 +52,7 @@ Trait IDs match the `id` field in `traits.json`. Lookups are dictionary-based, s
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).
